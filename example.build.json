@@ -1,0 +1,35 @@
+{
+  "config": {
+    "fileName": "name",
+    "version": "0.0",
+    "zipCompression": 5,
+    "sourceDir":"C:/",
+    "buildDir":"C:/build",
+
+    "obfuscateFileNames": {
+      "jbeam": false,
+      "dae": false,
+      "materials.json": false
+    },
+
+    "flatten": true,
+    "flattenExtensions": [".jbeam", ".dae", ".materials.json"],
+
+
+    "exclude": [
+      "build.json",
+      "build/",
+      ".gitignore",
+      ".vscode/",
+      ".git/",
+      "__pycache__/",
+      ".github/",
+      "*.py",
+      "*.zip",
+      "changelog.md",
+      "README.md"
+    ],
+
+    "debug": false
+  }
+}
