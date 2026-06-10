@@ -17,17 +17,17 @@
 
 
     "exclude": [
-      "build.json",
+      // Exclude Build stuff
+      "build.jsonc",
       "build/",
+      "*.zip",
+      // Exclude Github, Python and VSC
       ".gitignore",
       ".vscode/",
       ".git/",
       "__pycache__/",
       ".github/",
-      "*.py",
-      "*.zip",
-      "changelog.md",
-      "README.md"
+      "*.py"
     ],
 
     "debug": false

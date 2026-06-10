@@ -1,3 +1,2 @@
 @echo off
-python build.py
-pause
+python "D:\Coding\Mod Builder\build.py"

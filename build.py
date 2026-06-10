@@ -7,7 +7,7 @@ from dataclasses import dataclass
 
 
 BUILD_START = datetime.now()
-BUILD_JSON = Path.cwd() / "build.json"
+BUILD_JSON = Path.cwd() / "build.jsonc"
 debugging = False
 @dataclass
 class Config:
@@ -100,7 +100,7 @@ def main():
     printf("Starting Mod Builder")
 
     # Call Functions
-    buildFile = readJSON("build.json")
+    buildFile = readJSON(BUILD_JSON)
     CONF = Config.createConfig(buildFile)
 
 

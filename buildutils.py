@@ -2,8 +2,7 @@
 Common utilities for my scripts
 """
 from datetime import datetime
-import json
-import sys
+import json5, sys
 
 BUILD_START = datetime.now()
 
@@ -72,7 +71,7 @@ def elapsedTime():
     else:
         return f"{seconds:.0f}s"
 
-def readJSON(jsonFile: str = "build.json") -> dict:
+def readJSON(jsonFile: str = "build.jsonc") -> dict:
     """
     Read and parse a JSON configuration file.
     
@@ -86,11 +85,11 @@ def readJSON(jsonFile: str = "build.json") -> dict:
     
     try:
         with open(jsonFile, 'r') as f:
-            data = json.load(f)
+            data = json5.load(f)
     except FileNotFoundError:
         printf(f"{jsonFile} not found in current directory", "ERROR")
         sys.exit(1)
-    except json.JSONDecodeError as e:
+    except json5.JSONDecodeError as e:
         printf(f"Invalid JSON in {jsonFile}: {e}", "ERROR")
         sys.exit(1)
     except PermissionError:
